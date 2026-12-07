@@ -139,29 +139,6 @@ June through September 2020 accounted for approximately 61.9% of all overdue tas
 
 These figures represent the distribution of overdue records by their recorded target month. They do not establish when tasks became overdue or how long they remained outstanding.
 
-### 4.6 Status-Change and Target-Date Discrepancies
-
-An additional investigation compared the `Status Changed` and `Target` fields for the 858 overdue tasks.
-
-The date fields were converted into datetime format, and the difference between the status-change date and target date was calculated.
-
-The comparison produced the following results:
-
-- **Before target:** 612 tasks (71.33%).
-- **After target:** 242 tasks (28.21%).
-- **On target:** 4 tasks (0.47%).
-
-A substantial proportion of tasks flagged as overdue had a recorded status-change date before their target date.
-
-The discrepancy was concentrated in particular statuses:
-
-- **Open / Ongoing Works:** 465 of 485 records had status-change dates before their target dates.
-- **Rejected / Action Required:** 118 of 121 records had status-change dates before their target dates.
-- **JPC Sign Off:** 159 of 178 records had status-change dates after their target dates.
-- **Works Complete / Resolved:** 48 of 60 records had status-change dates after their target dates.
-
-![Status-Change Dates vs. Target Dates](./reports/overdue_date_discrepancy.png)
-
 ## 5. Recommendations
 
 Based on the analysis, the following improvements could strengthen construction project information management:
