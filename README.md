@@ -46,8 +46,7 @@ Construction and Project Management Example Data, sourced from Kaggle.
 The analysis uses two CSV files containing project form records and project task records.
 
 ## Project Status
-
-Initial data exploration, quality checks, analysis, and visualizations completed. Written reporting and repository documentation are in progress. An interactive dashboard is a potential future addition.
+Complete!
 
 ## Limitations
 
