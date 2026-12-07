@@ -24,7 +24,6 @@ The dashboard includes:
 - Assess the completeness and consistency of operational records.
 - Identify missing values, repeated references, and potential data-quality issues.
 - Analyze task status, priority, and overdue work across project groups.
-- Investigate inconsistencies between recorded target dates and status-change dates.
 - Develop visual reporting to communicate findings and support operational decision-making.
 
 ## Tools
@@ -34,6 +33,7 @@ The dashboard includes:
 - Matplotlib
 - Google Colab
 - GitHub
+- Streamlit
 
 ## Key Findings
 
@@ -47,7 +47,7 @@ The dashboard includes:
 - `data/` – Dataset information and source documentation.
 - `notebooks/` – Data cleaning, quality checks, and analysis.
 - `reports/` – Data quality findings, written analysis, and visualizations.
-- `dashboard/` – Planned interactive dashboard.
+- `dashboard/` – interactive Streamlit dashboard.
 
 ## Data Source
 
