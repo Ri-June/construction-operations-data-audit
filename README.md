@@ -28,7 +28,6 @@ Using construction project forms and task records, the analysis investigates mis
 - **Overdue rates:** Quality had the highest overdue rate at 32.65%, followed by Design Team at 30.55%.
 - **Missing priorities:** Approximately 81% of task records had no recorded priority.
 - **Record identifiers:** Repeated reference values were identified, but combining project identifiers with reference values produced unique composite identifiers.
-- **Date discrepancies:** 71.33% of overdue records had a recorded status-change date before their target date, highlighting a potential inconsistency requiring further investigation.
 
 ## Project Structure
 
