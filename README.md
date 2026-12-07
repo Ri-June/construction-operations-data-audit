@@ -6,6 +6,19 @@ This project explores construction project management data to assess data qualit
 
 Using construction project forms and task records, the analysis investigates missing information, record identifiers, task priorities, overdue work, and workflow statuses. Python-based analysis and visualizations are used to identify potential data-quality issues and operational patterns.
 
+## Live Dashboard
+
+Explore the interactive Construction Operations Data Audit dashboard:
+
+[**Open the Live Dashboard**](https://construction-operations-data-audit-huugbph5jwugrtrz7hejc8.streamlit.app/)
+
+The dashboard includes:
+- Key project and task metrics
+- Overdue task rates by group
+- Missing task priorities by group
+- Overdue tasks by status
+- An interactive record explorer
+
 ## Objectives
 
 - Assess the completeness and consistency of operational records.
