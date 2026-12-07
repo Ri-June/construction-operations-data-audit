@@ -51,5 +51,3 @@ Complete!
 ## Limitations
 
 This is an exploratory analysis of publicly available sample data. The dataset contains historical records primarily from 2019–2020 and should not be interpreted as representative of the entire construction industry.
-
-The meaning of certain
